@@ -5,5 +5,7 @@ The goal of this project is to put the user in the position of a president of a 
 Known Limitations: The parameters for the epidemic might be slightly unrealistic (ex. epidemic progresses too quickly, etc.) and would likely require more and more fine-tuning in order to optimize the realism of the simulation. 
 
 Example Playthrough for Days 1-4:
+
+
 <img width="562" height="673" alt="Screenshot 2026-12-10 at 3 22 35 PM" src="https://github.com/user-attachments/assets/8bb55ca9-ca0f-435f-ac05-2760560754d3" />
 
